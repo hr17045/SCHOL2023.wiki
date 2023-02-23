@@ -1,5 +1,5 @@
 **Friday 17th Feb**
 * Today I signed up to Github Pro. With just a few simple steps, I set up my pro account by validating my identity as a student at school so that features were granted free of cost. 
 * I also set up this wiki page where I will comment and log my thinking and iterations throughout my project which can be seen in my project schedule. 
-* After reading through the Fundamentals page sent to us by Mr Ganess, I think that I will best use the features of cloning my code from github to my computer (or vice versa) AND the pulling and pushing feature to upload work to my Github. 
+* After reading through the [Fundamentals Page] (https://github.com/sacred-heart-college/git-github-fundamentals_13CSC-hr17045) sent to us by Mr Ganess, I think that I will best use the features of cloning my code from github to my computer (or vice versa) AND the pulling and pushing feature to upload work to my Github. 
 * These tasks to set up the wiki page, apply for a pro membership with github and reading through the Fundamentals page were not a very complex task. I will rate it on a 1-5 point scale as 1 being very difficult and 5 being very easy. I rate these tasks a 4.
