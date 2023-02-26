@@ -5,7 +5,7 @@
 * These tasks to set up the wiki page, apply for a pro membership with github and reading through the Fundamentals page were not a very complex task. I will rate it on a 1-5 point scale as 1 being very difficult and 5 being very easy. I rate these tasks a 4. ⭐⭐⭐⭐
 
 
-***
+***Week Two
 
 
 ## Friday 21st Feb
