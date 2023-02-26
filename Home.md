@@ -9,6 +9,7 @@
    * Has it been done before?
    * Methodologies - usability evaluation
    * Concepts
-3. Development 
+3. Development of Code
    * Research
    * Method/Procedures
+   * Trial and Test Techniques
