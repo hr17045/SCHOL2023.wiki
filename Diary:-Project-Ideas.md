@@ -22,5 +22,5 @@ target audience, resources to be used in order to complete my project and the pr
 ## Monday 27th Feb
 **Plan for the week:**
 > Discuss the project idea and propose it to potential client - Mr Calvert, Mr Croxford ✅
-> Write my proposal for client and Mr Ganess
+>  Write my proposal for client and Mr Ganess
 > Begin research task by end of week in week 4
