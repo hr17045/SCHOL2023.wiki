@@ -27,3 +27,9 @@ target audience, resources to be used in order to complete my project and the pr
 > Begin [research task](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Research) by end of week in week 4
 
 ## Monday 27th Feb
+* I arranged this wiki page further to include three separated diaries to make it clearer for reader;
+   * [Project Ideas]()
+   * [Research]()
+   * [Developing Code]()
+This was suggested by Mr Ganess as he felt as my diary entries increased, it would become more cluttered and harder to read.
+* I talked to Mr Calvert and proposed to him a project idea of a personalised calendar for different departments that school teachers are in so that they can sign up and select a calendar that best suits their purpose.
