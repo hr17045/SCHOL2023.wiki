@@ -1,1 +1,1 @@
-[Diary 1 - Ideas](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Project-Ideas) 
+[Diary 1 - Ideas](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Project-Ideas) | [Diary 2 - Research](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Research) | 
