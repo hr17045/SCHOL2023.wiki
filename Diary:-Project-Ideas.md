@@ -24,6 +24,6 @@ target audience, resources to be used in order to complete my project and the pr
 
 > Write my proposal for client and Mr Ganess
 
-> Begin [research task]( by end of week in week 4
+> Begin [research task](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Research) by end of week in week 4
 
 ## Monday 27th Feb
