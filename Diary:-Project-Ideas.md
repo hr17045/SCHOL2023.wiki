@@ -33,4 +33,6 @@ target audience, resources to be used in order to complete my project and the pr
    * [Developing Code](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Developing-Code)
 
 This was suggested by Mr Ganess as he felt as my diary entries increased, it would become more cluttered and harder to read.
-* I talked to Mr Calvert and proposed to him a project idea of a personalised calendar for different departments that school teachers are in so that they can sign up and select a calendar that best suits their purpose.
+* I talked to Mr Calvert and proposed to him a project idea of a personalised calendar for different departments that school teachers are in so that they can sign up and select a calendar that best suits their purpose. This allowed me to complete my first task for this week's plan. 
+
+⭐⭐⭐⭐
