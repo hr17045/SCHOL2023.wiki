@@ -35,4 +35,6 @@ target audience, resources to be used in order to complete my project and the pr
 This was suggested by Mr Ganess as he felt as my diary entries increased, it would become more cluttered and harder to read.
 * I talked to Mr Calvert and proposed to him a project idea of a personalised calendar for different departments that school teachers are in so that they can sign up and select a calendar that best suits their purpose. This allowed me to complete my first task for this week's plan. 
 
+* I have decided to add to my projects' 'To Do List' every week as I add a plan for the week. I will add these tasks for the week into my projects and edit any others that need to be updated due to completion, extension, or void as I have changed my plan.
+
 ⭐⭐⭐⭐
