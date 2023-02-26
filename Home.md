@@ -10,6 +10,6 @@
    * Methodologies - usability evaluation
    * Concepts
 3. Development of Code
-   * Research
+   * Research coding techniques
    * Method/Procedures
    * Trial and Test Techniques
