@@ -1,1 +1,1 @@
-HR17045 2023 
+[Diary 1 - Ideas](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Project-Ideas) 
