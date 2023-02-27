@@ -42,4 +42,5 @@ This was suggested by Mr Ganess as he felt as my diary entries increased, it wou
 ## Tuesday 28th Feb
 * Today I had a discussion with Mr Ganess. I proposed my idea and took feedback from him. My initial idea to create a personalised to do list/calendar may not be robust enough so Mr Ganess suggested an alternative: a calendar/reminder pop up for teachers in selected departments to use for events and tasks needed to complete which is all uploaded to a single calendar that they can all view/edit. This will allow teachers in their select departments to highlight events that may need collaboration with i.e. marking English assessments. When an English teacher puts this task into the application, all the other English teachers inside the app can view, communicate and add to the task. 
 * I now look to creating a survey and discussing this idea with various teachers across departments to highlight some main issues that my app can include that these teachers have found an issue with their current system of communicating and planning.
+* My researching of this project can be found [here](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Research)
 ⭐⭐⭐⭐
