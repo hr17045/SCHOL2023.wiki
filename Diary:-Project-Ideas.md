@@ -26,9 +26,9 @@ target audience, resources to be used in order to complete my project and the pr
 **Plan for the week:**
 > Discuss the project idea and propose it to potential client - Mr Calvert, Mr Croxford ✅
 
-> Write my proposal for client and Mr Ganess
+> Write my proposal for client and Mr Ganess ✅
 
-> Begin [research task](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Research) by end of week in week 4
+> Begin [research task](https://github.com/hr17045/SCHOL2023/wiki/Diary:-Research) by end of week in week 4 ✅
 
 ## Monday 27th Feb
 * I arranged this wiki page further to include three separated diaries to make it clearer for reader;
