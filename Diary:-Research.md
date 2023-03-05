@@ -14,7 +14,7 @@
 
 This table will contribute to finding ideas for my outcome by researching other outcomes similar or different to my own proposed one to develop. Applications/features will be used from my own knowledge of reminder/calendar apps and also any mentioned in my interviews with stakeholders/teachers
 
-| Item   | Plus   | Minus   | Interesting |
+| Item   | Positives   | Negatives   | Interesting Features |
 |--------|--------|---------|-------------|
 |        |        |         |             |
 
