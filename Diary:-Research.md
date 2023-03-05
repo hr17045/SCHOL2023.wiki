@@ -8,4 +8,13 @@
 
 > Plan outcomes of my research and draft some concepts of my application
 
+## Monday 6th March
+
+**PMI Table (Plus, Minus, Interesting Table)**
+
+This table will contribute to finding ideas for my outcome by researching other outcomes similar or different to my own proposed one to develop
+
+|    |    |    |
+|----|----|----|
+
 ***
