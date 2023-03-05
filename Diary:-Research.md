@@ -15,7 +15,8 @@
 This table will contribute to finding ideas for my outcome by researching other outcomes similar or different to my own proposed one to develop
 
 | Item   | Plus   | Minus   | Interesting |
-|----|----|----|
-|    |    |    |
-|----|----|----|
+|--------|--------|---------|-------------|
+|        |        |         |             |
+|--------|--------|---------|-------------|
+
 ***
