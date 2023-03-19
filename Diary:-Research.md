@@ -10,6 +10,9 @@
 
 ## Monday 6th March
 
+**Researching Other Outcomes:**
+<br>To get some ideas for my outcome I will start out with researching some other outcomes that are similar or different to the one that I have proposed to develop.
+
 **PMI Table (Plus, Minus, Interesting Table)**
 
 This table will contribute to finding ideas for my outcome by researching other outcomes similar or different to my own proposed one to develop. Applications/features will be used from my own knowledge of reminder/calendar apps and also any mentioned in my interviews with stakeholders/teachers
