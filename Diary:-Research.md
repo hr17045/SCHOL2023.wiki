@@ -26,3 +26,37 @@ This table will contribute to finding ideas for my outcome by researching other 
 
 
 ***
+
+**User Experience (UX) Methodologies**
+
+[Peter Morville’s User Experience Honeycomb:](http://semanticstudios.com/user_experience_design/)
+
+![Honeycomb](https://semanticstudios.com/wp-content/uploads/2004/06/honeycomb.jpg)
+
+
+
+Peter Morville’s User Experience Honeycomb notes that in order for there to be a meaningful and
+valuable user experience, information must be useful, usable, desirable, findable, accessible, and
+credible.
+He notes that in order for there to be a meaningful and valuable user experience, information must
+be:
+* Useful: Your content should be original and fulfil a need
+* Usable: Outcome must be easy to use
+* Desirable: Image, identity, brand, and other design elements are used to evoke emotion
+and appreciation
+* Findable: Content needs to be navigable and locatable onsite and offsite
+* Accessible: Content needs to be accessible to people with disabilities
+* Credible: Users must trust and believe what you tell them<br>
+
+
+<br>**I will compare my proposed project against the requirements of the UX Honeycomb:** <br>
+<br>**Useful** - The app/website I am proposing addresses a specific need of the target audience, which is to manage tasks, reminders, calendar, and communication within specific departments. This makes it a useful tool for teachers who are often overwhelmed with their workload.<br>
+<br>**Usable** - The app/website should be easy to use and navigate, and its features should be intuitive. I will take into account the demographics and tech-savviness of my target audience, ensuring that the app is accessible to everyone.<br>
+<br>**Desirable** - The app/website should have a visually appealing design that resonates with the target audience. A clean and simple user interface can go a long way in improving the user experience.<br>
+<br>**Findable** - Teachers should be able to easily find and access the app/website. I will consider using search engine techniques, including using relevant keywords and optimising my website's structure and content.<br>
+<br>**Accessible** - The app/website should be accessible to everyone with permission. I will consider using accessible design principles, including providing alt text for images and ensuring that the app/website is keyboard-friendly. I will ensure that the app/website is easy and simple to log in/sign up for new teachers and implement a secure database for username, passwords and things entered into the calendar/reminder system.<br>
+<br>**Credible** - The app/website should be trustworthy and reliable. Teachers need to feel confident that the app/website will help them manage their workload and improve their communication with colleagues.<br>
+
+<br>Overall, my project shows a good understanding of the importance of a good user experience. By addressing the key components of the Peter Morville UX Honeycomb, I can ensure that my app/website is a valuable tool for teachers at Sacred Heart College and potentially beyond.
+
+
