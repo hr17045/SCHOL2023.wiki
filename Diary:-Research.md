@@ -35,11 +35,11 @@ This table will contribute to finding ideas for my outcome by researching other 
 
 
 
-Peter Morville’s User Experience Honeycomb notes that in order for there to be a meaningful and
-valuable user experience, information must be useful, usable, desirable, findable, accessible, and
-credible.
-He notes that in order for there to be a meaningful and valuable user experience, information must
-be:
+_Peter Morville’s User Experience Honeycomb notes that in order for there to be a meaningful and_
+_valuable user experience, information must be useful, usable, desirable, findable, accessible, and_
+_credible._
+_He notes that in order for there to be a meaningful and valuable user experience, information must_
+_be:_
 * Useful: Your content should be original and fulfil a need
 * Usable: Outcome must be easy to use
 * Desirable: Image, identity, brand, and other design elements are used to evoke emotion
