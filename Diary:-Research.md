@@ -81,3 +81,10 @@ I have created a survey for teachers(stakeholders) to receive feedback on my pro
 
 
 This survey is an important aspect of my research because it allows me to gather feedback from my target audience (in this case, teachers) on the features of my calendar/reminder application. By asking for their opinions and suggestions, I can identify areas that need improvement or features that are missing from my application. This will enable me to make informed decisions about which features to prioritise and how to improve the overall user experience of my application. Additionally, by comparing my application to other similar apps/websites, I can gain insight into what features are expected and desirable in this type of application.
+
+
+
+### Low Fidelity Design 1 & 2
+
+Based on this information that I received from surveys from teachers/stakeholders, I can prepare a couple of low fidelity designs (drawn by hand) to propose to my client. These will include a log in page where teachers may log in and select the department of the school that they are a part of, which will then take them to Low Fidelity Design 2 which is the main page of the calendar, with certain features added in accordingly from my survey (e.g simple design so no clutter, share button etc.): 
+
