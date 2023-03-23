@@ -8,7 +8,7 @@
 
 > Plan outcomes of my research and draft some concepts of my application
 
-## Monday 6th March
+## Starting Monday 6th March
 
 **Researching Other Outcomes:**
 <br>To get some ideas for my outcome I will start out with researching some other outcomes that are similar or different to the one that I have proposed to develop.
