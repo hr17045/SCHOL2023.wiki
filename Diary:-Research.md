@@ -59,6 +59,7 @@ and appreciation
 
 <br>Overall, my project shows a good understanding of the importance of a good user experience. By addressing the key components of the Peter Morville UX Honeycomb, I can ensure that my app/website is a valuable tool for teachers at Sacred Heart College and potentially beyond.
 
+***
 
 ### Methodology 1: User Research
 
