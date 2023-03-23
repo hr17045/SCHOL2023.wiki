@@ -78,3 +78,6 @@ I have created a survey for teachers(stakeholders) to receive feedback on my pro
 
 
 ![survey screenshot 3](https://user-images.githubusercontent.com/103399683/227364117-7d71695f-bac5-4edf-ab87-56943bd94397.png)
+
+
+This survey is an important aspect of my research because it allows me to gather feedback from my target audience (in this case, teachers) on the features of my calendar/reminder application. By asking for their opinions and suggestions, I can identify areas that need improvement or features that are missing from my application. This will enable me to make informed decisions about which features to prioritise and how to improve the overall user experience of my application. Additionally, by comparing my application to other similar apps/websites, I can gain insight into what features are expected and desirable in this type of application.
