@@ -2,6 +2,7 @@
 
 **Idea for my coding project:**
 * Personalised To-Do List/Calendar for teachers in different departments.
+* collarborative so teachers can work together and have the same reminders and calendar events assigned with the same teachers in their department
 
 ### Ideas for coding my project:
 1. User authentication and data management: I will need to create a signup/login page where teachers can enter their information and educational department. This will require user authentication and data management features to securely store and retrieve user data.
