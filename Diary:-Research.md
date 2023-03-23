@@ -4,9 +4,11 @@
 **Plan for my research task:**
 > Prepare questions to be asking interviewed teachers to outline features in a their current system that I can add/improve
 
-> Gather research for methodologies to do a usability evaluation on planned project
+> Gather research using methodologies and do a usability evaluation on my planned project
 
-> Plan outcomes of my research and draft some concepts of my application
+> Plan outcomes from my research and draft some concepts of my application
+
+> Propose low and high fidelity designs to client/stakeholders to receive feedback and produce a design for my Log In and Main Page for my application
 
 ## Starting Monday 6th March
 
