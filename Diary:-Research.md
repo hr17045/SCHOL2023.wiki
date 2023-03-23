@@ -60,3 +60,21 @@ and appreciation
 <br>Overall, my project shows a good understanding of the importance of a good user experience. By addressing the key components of the Peter Morville UX Honeycomb, I can ensure that my app/website is a valuable tool for teachers at Sacred Heart College and potentially beyond.
 
 
+### Methodology 1: User Research
+
+[Teacher survey](https://docs.google.com/forms/d/e/1FAIpQLSePbzbvS9RIadg8tq4-OFp9Oi_1rUXTGlx7bK4UGzAaDbVvkQ/viewform?usp=share_link)
+
+I have created a survey for teachers(stakeholders) to receive feedback on my project to outline any features that can be improved, added or used in my calendar/reminder application. Using comparisons from other similar apps/websites (google calendar etc.) I can use features and improve some to make it desirable for my client. Below are responses to my survey from three different teachers:
+
+
+
+
+
+![screenshot survey 1](https://user-images.githubusercontent.com/103399683/227362457-3f175ba3-c5f1-4558-a85b-ccb33c9da16c.png )
+
+
+
+![Survey screenshot 2](https://user-images.githubusercontent.com/103399683/227363630-bc97f7d4-e1a5-43f4-be21-cfc82f73862a.png)
+
+
+![survey screenshot 3](https://user-images.githubusercontent.com/103399683/227364117-7d71695f-bac5-4edf-ab87-56943bd94397.png)
