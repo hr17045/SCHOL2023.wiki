@@ -89,7 +89,7 @@ This survey is an important aspect of my research because it allows me to gather
 ***
 
 
-**Methodology 2 - Visual Design**
+### Methodology 2: Visual Design
 
 Visual design is an important aspect of app/website development as it plays a crucial role in determining the user's perception of the tool and how easy it is to use. The design for my application is leaning towards being a basic calendar looking software which means that it is a familiar look for users as they will have used calendars such as Google Calendar previously. This means that it will be recognisable for the user and will not have too many issues navigating and using it. In my early mockups (low fidelity), I have included an extremely familiar login page so that users can easily navigate and select their department, and the calendar is designed as a basic calendar with noticeable buttons and messages so that the user can add/create/share tasks/reminders with the other teachers in that department.
 
@@ -97,7 +97,10 @@ Visual design is an important aspect of app/website development as it plays a cr
 ***
 
 
-**Methodology 3 - Usability** <br> **Usability Testing:** This is having my stakeholder/teacher evaluating my designed outcomes to identify any issues and problems to fix or add to the design so that it fits their requirements. Usability testing is an essential step in app development, as it helps to identify any usability issues that may affect the user's experience. My designs are usability tested so that I can use iterative strategies to implement any features and fixes to any issues found. This ensures that my designs will be built properly and in depth so that it meets my clients requirements.
+### Methodology 3: Usability 
+
+**Usability Testing:** 
+This is having my stakeholder/teacher evaluating my designed outcomes to identify any issues and problems to fix or add to the design so that it fits their requirements. Usability testing is an essential step in app development, as it helps to identify any usability issues that may affect the user's experience. My designs are usability tested so that I can use iterative strategies to implement any features and fixes to any issues found. This ensures that my designs will be built properly and in depth so that it meets my clients requirements.
 
 
 ***
