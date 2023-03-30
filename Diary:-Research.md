@@ -86,11 +86,21 @@ and appreciation
 This survey is an important aspect of my research because it allows me to gather feedback from my target audience (in this case, teachers) on the features of my calendar/reminder application. By asking for their opinions and suggestions, I can identify areas that need improvement or features that are missing from my application. This will enable me to make informed decisions about which features to prioritise and how to improve the overall user experience of my application. Additionally, by comparing my application to other similar apps/websites, I can gain insight into what features are expected and desirable in this type of application.
 
 
+***
+
+
 **Methodology 2 - Visual Design**
 
 Visual design is an important aspect of app/website development as it plays a crucial role in determining the user's perception of the tool and how easy it is to use. The design for my application is leaning towards being a basic calendar looking software which means that it is a familiar look for users as they will have used calendars such as Google Calendar previously. This means that it will be recognisable for the user and will not have too many issues navigating and using it. In my early mockups (low fidelity), I have included an extremely familiar login page so that users can easily navigate and select their department, and the calendar is designed as a basic calendar with noticeable buttons and messages so that the user can add/create/share tasks/reminders with the other teachers in that department.
 
+
+***
+
+
 **Methodology 3 - Usability** <br> **Usability Testing:** This is having my stakeholder/teacher evaluating my designed outcomes to identify any issues and problems to fix or add to the design so that it fits their requirements. Usability testing is an essential step in app development, as it helps to identify any usability issues that may affect the user's experience. My designs are usability tested so that I can use iterative strategies to implement any features and fixes to any issues found. This ensures that my designs will be built properly and in depth so that it meets my clients requirements.
+
+
+***
 
 
 ### Low Fidelity Design 1 & 2
@@ -117,6 +127,9 @@ Based on this information that I received from surveys from teachers/stakeholder
 ###High Fidelity Designs:
 
 
+***
+
+
 **High Fidelity - Main Calendar Page**
 
 ![Screenshot 2023-03-31 121358](https://user-images.githubusercontent.com/103399683/228985242-fd0ec1c5-ded7-4b3c-a934-af0671c06126.png)
@@ -130,6 +143,9 @@ Based on this information that I received from surveys from teachers/stakeholder
 ![Screenshot 2023-03-31 121705](https://user-images.githubusercontent.com/103399683/228985513-02b7dbd2-3b29-4806-b3e2-290be59c3bc8.png)
 
 <BR> **Designs:** <br> My high fidelity designs which I have now proposed for my client/stakeholders will be my designs for my application. My main page of the calendar represents a very basic design for a calendar but will have added features which differentiate it from others and have a collaborative touch to it. My login page again features a very familiar design and also features the selection of the department when signing up to my application. 
+
+
+***
 
 
 **Iteration Implementation:** <br>Iteration Implementation is using feedback from a user and then implementing it into the designs. When I designed my application, my client looked at my designs to see what else was needed and what needed to be improved for my next iteration. An example of an iteration process I used in my designing is where the submit button on my login page was located. This used the Nielson’s heuristics for having a recognisable design for users. 
