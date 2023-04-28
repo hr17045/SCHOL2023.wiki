@@ -5,6 +5,10 @@
 **Friday 7th April**: 
 * I developed a base for my login page. Using sources from Youtube and Stack Overflow, I got the functionality of the login page working (buttons, text boxes, dropdowns). With the help from Liam, I connected a database and will next be working on encrypting the passwords entered into the database to add security in my application.
 
+![Login](https://user-images.githubusercontent.com/103399683/235020059-fc7b20a6-b5b4-451b-806c-46b5b4eec682.png)
+![Login dropdown](https://user-images.githubusercontent.com/103399683/235020124-9af09503-7f16-485f-81d3-d003e45a5491.png)
+
+
 ***
 
 ## Week 4 
