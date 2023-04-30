@@ -23,4 +23,7 @@ _Enjoyed the holiday a bit too much..._
 
 ## Week 5
 **Monday 1st March**:
-* I began work on my main calendar page (after user successfully logs in).
+* I began work on my main calendar page (after user successfully logs in). 
+* With the help of Liam, I wrote the code to successfully encrypt and hash passwords entered in to my signup page. Code was adjusted so that the hashed password also is accepted when the original password is entered through the Log In page.
+![encrypt](https://user-images.githubusercontent.com/103399683/235377748-10b37467-e815-42d1-88c9-f6a98dcf92dd.png)
+_Above is an example when testing the encryption. This was a successful test._
