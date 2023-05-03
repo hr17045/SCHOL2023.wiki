@@ -27,3 +27,15 @@ _Enjoyed the holiday a bit too much..._
 * With the help of Liam, I wrote the code to successfully encrypt and hash passwords entered in to my signup page. Code was adjusted so that the hashed password also is accepted when the original password is entered through the Log In page.
 ![encrypt](https://user-images.githubusercontent.com/103399683/235377748-10b37467-e815-42d1-88c9-f6a98dcf92dd.png)
 _Above is an example when testing the encryption. This was a successful test._
+
+**Thursday 4th March**:
+* Added a button which redirects to login page if you already have an account and vice versa. 
+
+Signup:
+![Screenshot 2023-05-04 100621](https://user-images.githubusercontent.com/103399683/236060684-4f4a2c57-7dd0-468b-81ed-148b0303149e.png)
+
+Login:
+![Screenshot 2023-05-04 100927](https://user-images.githubusercontent.com/103399683/236060901-e0ace147-8891-462d-be22-0372aa4be317.png)
+
+
+
