@@ -37,5 +37,14 @@ Signup:
 Login:
 ![Screenshot 2023-05-04 100927](https://user-images.githubusercontent.com/103399683/236060901-e0ace147-8891-462d-be22-0372aa4be317.png)
 
+***
+## Week 6
+**Monday 8th March**:
+* Using the FullCalendar JS library, I have begun creating my main calendar page that will be accessed the most. I have managed to make it work now with many attempts trying. I asked resources including classmates, ChatGPT, and youtube to find how to do it correctly. Here is the first iteration of my calendar page:
+![Screenshot 2023-05-08 122426](https://user-images.githubusercontent.com/103399683/236710489-da99cb92-b152-4b73-a4ac-e6e876232c21.png)
+
+* I pushed this code to a new branch named 'calendar'. I will now be creating branches for each page of my website to manage where I code and test my code before uploading it to my main code.
+
+
 
 
