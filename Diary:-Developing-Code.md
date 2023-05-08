@@ -46,6 +46,8 @@ Login:
 * I pushed this code to a new branch named 'calendar'. I will now be creating branches for each page of my website to manage where I code and test my code before uploading it to my main code.
 
 * I created a pull request and merged a branch named 'signup' to my main code. I edited my signup page so that it would ensure a correct email address was entered and that both 'password' and 'confirm password' entries match. If they do not follow these parameters, there is a JS popup displaying the error message.
+![Screenshot 2023-05-08 145311](https://user-images.githubusercontent.com/103399683/236723611-f9800a75-373e-4ad7-bf7f-f9c67ded8734.png)
+
 
 
 
