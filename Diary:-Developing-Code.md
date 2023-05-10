@@ -22,13 +22,13 @@ _Enjoyed the holiday a bit too much..._
 ***
 
 ## Week 5
-**Monday 1st March**:
+**Monday 1st May**:
 * I began work on my main calendar page (after user successfully logs in). 
 * With the help of Liam, I wrote the code to successfully encrypt and hash passwords entered in to my signup page. Code was adjusted so that the hashed password also is accepted when the original password is entered through the Log In page.
 ![encrypt](https://user-images.githubusercontent.com/103399683/235377748-10b37467-e815-42d1-88c9-f6a98dcf92dd.png)
 _Above is an example when testing the encryption. This was a successful test._
 
-**Thursday 4th March**:
+**Thursday 4th May**:
 * Added a button which redirects to login page if you already have an account and vice versa. 
 
 Signup:
@@ -39,7 +39,7 @@ Login:
 
 ***
 ## Week 6
-**Monday 8th March**:
+**Monday 8th May**:
 * Using the FullCalendar JS library, I have begun creating my main calendar page that will be accessed the most. I have managed to make it work now with many attempts trying. I asked resources including classmates, ChatGPT, and youtube to find how to do it correctly. Here is the first iteration of my calendar page:
 ![Screenshot 2023-05-08 122426](https://user-images.githubusercontent.com/103399683/236710489-da99cb92-b152-4b73-a4ac-e6e876232c21.png)
 
@@ -48,6 +48,10 @@ Login:
 * I created a pull request and merged a branch named 'signup' to my main code. I edited my signup page so that it would ensure a correct email address was entered and that both 'password' and 'confirm password' entries match. If they do not follow these parameters, there is a JS popup displaying the error message.
 ![Screenshot 2023-05-08 145311](https://user-images.githubusercontent.com/103399683/236723611-f9800a75-373e-4ad7-bf7f-f9c67ded8734.png)
 
+**Thursday 11th May**:
+* I have begun tryig to create a feature on the calendar where the user may click on a day of the week on the calendar and a form pops up so that they can enter the event details for that day. At the moment, user can click the buttons and add an event, however the events are saving all to one day and an extension of that task extends to their desired day. I am working to fix this:
+![Screenshot 2023-05-11 114212](https://github.com/hr17045/SCHOL2023/assets/103399683/333c3551-d00c-4069-a051-16c56634761e)
+_These events on '10th May' are actually all on different dates but the name of the event stays on 10th May and the bar that represents how long the event lasts for extends to where it is supposed to be._
 
 
 
