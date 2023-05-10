@@ -49,7 +49,7 @@ Login:
 ![Screenshot 2023-05-08 145311](https://user-images.githubusercontent.com/103399683/236723611-f9800a75-373e-4ad7-bf7f-f9c67ded8734.png)
 
 **Thursday 11th May**:
-* I have begun tryig to create a feature on the calendar where the user may click on a day of the week on the calendar and a form pops up so that they can enter the event details for that day. At the moment, user can click the buttons and add an event, however the events are saving all to one day and an extension of that task extends to their desired day. I am working to fix this:
+* I have begun trying to create a feature on the calendar where the user may click on a day of the week on the calendar and a form pops up so that they can enter the event details for that day. At the moment, user can click the buttons and add an event, however the events are saving all to one day and an extension of that task extends to their desired day. I am working to fix this:
 ![Screenshot 2023-05-11 114212](https://github.com/hr17045/SCHOL2023/assets/103399683/333c3551-d00c-4069-a051-16c56634761e)
 _These events on '10th May' are actually all on different dates but the name of the event stays on 10th May and the bar that represents how long the event lasts for extends to where it is supposed to be._
 
