@@ -53,6 +53,12 @@ Login:
 ![Screenshot 2023-05-11 114212](https://github.com/hr17045/SCHOL2023/assets/103399683/333c3551-d00c-4069-a051-16c56634761e)
 _These events on '10th May' are actually all on different dates but the name of the event stays on 10th May and the bar that represents how long the event lasts for extends to where it is supposed to be._
 
+**Friday 12th May**:
+* Completed a header toolbar:
+
+![Screenshot 2023-05-12 123842](https://github.com/hr17045/SCHOL2023/assets/103399683/2bc20946-ac85-444d-a2cd-6b225ef4c3d6)
+
+_Includes previous and next buttons and display changers for the day, week or month._
 
 
 
