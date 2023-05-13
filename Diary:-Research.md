@@ -127,10 +127,10 @@ Based on this information that I received from surveys from teachers/stakeholder
 
 ![Screenshot 2023-03-31 121334](https://user-images.githubusercontent.com/103399683/228985031-a2971d4e-a5a6-44e8-8429-7d98ae16f965.png)
 
-###High Fidelity Designs:
-
 
 ***
+
+### High Fidelity Designs:
 
 
 **High Fidelity - Main Calendar Page**
