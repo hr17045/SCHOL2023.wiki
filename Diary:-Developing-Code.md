@@ -38,6 +38,7 @@ Login:
 ![Screenshot 2023-05-04 100927](https://user-images.githubusercontent.com/103399683/236060901-e0ace147-8891-462d-be22-0372aa4be317.png)
 
 ***
+
 ## Week 6
 **Monday 8th May**:
 * Using the FullCalendar JS library, I have begun creating my main calendar page that will be accessed the most. I have managed to make it work now with many attempts trying. I asked resources including classmates, ChatGPT, and youtube to find how to do it correctly. Here is the first iteration of my calendar page:
@@ -59,6 +60,8 @@ _These events on '10th May' are actually all on different dates but the name of 
 ![Screenshot 2023-05-12 123842](https://github.com/hr17045/SCHOL2023/assets/103399683/2bc20946-ac85-444d-a2cd-6b225ef4c3d6)
 
 _Includes previous and next buttons and display changers for the day, week or month._
+
+***
 
 ## Week 7
 **Monday 15th May**:
