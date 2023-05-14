@@ -60,5 +60,9 @@ _These events on '10th May' are actually all on different dates but the name of 
 
 _Includes previous and next buttons and display changers for the day, week or month._
 
+## Week 7
+**Monday 15th May**:
+* I am using tutorials from FullCalendar to assist me in building my calendar page for the website - [FullCalendar](https://fullcalendar.io/docs/getting-started)
+
 
 
