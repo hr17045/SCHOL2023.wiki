@@ -67,5 +67,12 @@ _Includes previous and next buttons and display changers for the day, week or mo
 **Monday 15th May**:
 * I am using tutorials from FullCalendar to assist me in building my calendar page for the website - [FullCalendar](https://fullcalendar.io/docs/getting-started)
 
+**Sunday 21st May**:
+* Fixed Database Error - When I added new database for when users add a task, the original database for user email, passwords etc. would no longer work and my signup and login page were not functional.
+I now have both databases working properly, and when user presses the add task button, a form asking for title, end date and start date of the new task is presented.
+![Screenshot 2023-05-21 122138](https://github.com/hr17045/SCHOL2023/assets/103399683/f9df347d-9646-4b5f-b2b8-1c796d497234)
 
+![Screenshot 2023-05-21 122240](https://github.com/hr17045/SCHOL2023/assets/103399683/79db43a3-0386-459b-9bac-d089d25e1fbe)
+
+![Screenshot 2023-05-21 122306](https://github.com/hr17045/SCHOL2023/assets/103399683/9d550718-fcbe-470c-8d8d-398dd2fa8232)
 
