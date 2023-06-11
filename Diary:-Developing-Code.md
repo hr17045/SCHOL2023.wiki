@@ -84,5 +84,8 @@ I now have both databases working properly, and when user presses the add task b
 **Monday 12th June**: 
 **Calendar Page Design**
 * Today I begin styling my calendar page to suit the user's experience when navigating and using my calendar.
+* I have made my Add Task button display the form in the middle of the screen as a popup, which also does not allow scrolling in the background until the form is completed or exited. Form format was changed similarly to my login and signup page for user familiarity which is a heuristic for user experience.
+![Screenshot 2023-06-12 094258](https://github.com/hr17045/SCHOL2023/assets/103399683/1bc90aa6-c0fa-42d4-b2de-6139b0d37358)
+
 
 
