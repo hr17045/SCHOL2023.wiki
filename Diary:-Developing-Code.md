@@ -80,4 +80,9 @@ I now have both databases working properly, and when user presses the add task b
 **Monday 15th May**:
 ![Screenshot 2023-05-22 121013](https://github.com/hr17045/SCHOL2023/assets/103399683/e783bf7f-3973-400b-9fbb-277eddc9cda1)
 
+## Week 12
+**Monday 12th June**: 
+**Calendar Page Design**
+* Today I begin styling my calendar page to suit the user's experience when navigating and using my calendar.
+
 
