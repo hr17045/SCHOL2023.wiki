@@ -87,5 +87,13 @@ I now have both databases working properly, and when user presses the add task b
 * I have made my Add Task button display the form in the middle of the screen as a popup, which also does not allow scrolling in the background until the form is completed or exited. Form format was changed similarly to my login and signup page for user familiarity which is a heuristic for user experience.
 ![Screenshot 2023-06-12 094258](https://github.com/hr17045/SCHOL2023/assets/103399683/1bc90aa6-c0fa-42d4-b2de-6139b0d37358)
 
+***
+
+**Friday 21st July**:
+* I added a filter to my calendar where user can select which departments they wish to view. In my database I added a column for database that Mr Ganess suggested to achieve this goal. I added a section in my add task form so that user must select which department they wish to assign their task to.
+![Screenshot 2023-07-21 112156](https://github.com/hr17045/SCHOL2023/assets/103399683/1059faa2-e71a-4081-b35c-25e91977dd94)
 
 
+![Screenshot 2023-07-21 112242](https://github.com/hr17045/SCHOL2023/assets/103399683/76a11c0b-d7ec-44dd-acbd-7a6f08dcbf7d)
+
+![Screenshot 2023-07-21 112259](https://github.com/hr17045/SCHOL2023/assets/103399683/c11494a5-1b3c-42f9-9034-4427174a3faa)
