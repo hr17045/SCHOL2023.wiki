@@ -97,3 +97,16 @@ I now have both databases working properly, and when user presses the add task b
 ![Screenshot 2023-07-21 112242](https://github.com/hr17045/SCHOL2023/assets/103399683/76a11c0b-d7ec-44dd-acbd-7a6f08dcbf7d)
 
 ![Screenshot 2023-07-21 112259](https://github.com/hr17045/SCHOL2023/assets/103399683/c11494a5-1b3c-42f9-9034-4427174a3faa)
+
+***
+
+**Monday 24th July**:
+* I have added various features for the user experience of my calendar. User has the ability to choose which department of tasks they wish to view. Below is an example of user viewing 'All departments' and 'Commerce':
+![Screenshot 2023-07-24 103536](https://github.com/hr17045/SCHOL2023/assets/103399683/566d5837-76c2-4a1b-a06c-daaff1f3e3fe)
+![Screenshot 2023-07-24 103558](https://github.com/hr17045/SCHOL2023/assets/103399683/87979336-98a9-4e53-8d99-d559956f5670)
+
+* I added another feature where user can drag and drop their events to a different place on the calendar and this automatically updates the databse and saves their task to that place. Below is a picture of moving a task to another place:
+![Screenshot 2023-07-24 103615](https://github.com/hr17045/SCHOL2023/assets/103399683/71cc7eae-8c59-4b85-b1cc-4978b31e3a9b)
+
+* Finally, I added different colours for each department for the tasks. This means it is more recognisable for user to tell which task is assigned to each department:
+![Screenshot 2023-07-24 103629](https://github.com/hr17045/SCHOL2023/assets/103399683/b8accc54-089c-4433-bfb1-635e5c73fe96)
