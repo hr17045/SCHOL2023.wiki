@@ -110,3 +110,7 @@ I now have both databases working properly, and when user presses the add task b
 
 * Finally, I added different colours for each department for the tasks. This means it is more recognisable for user to tell which task is assigned to each department:
 ![Screenshot 2023-07-24 103629](https://github.com/hr17045/SCHOL2023/assets/103399683/b8accc54-089c-4433-bfb1-635e5c73fe96)
+
+**Feedback from client**:
+* Add a school term holidays or the calendar (education.govt.nz/school/school-terms-and-holiday-dates/#ical)
+* Weekend highlighted
